@@ -1,0 +1,17 @@
+{
+  "run_id": "cd9d4a31bd9848d68a71c787420bbb38",
+  "status": "completed",
+  "step": "done",
+  "error": null,
+  "artifact_path": "work\\outputs\\final_quiz.docx",
+  "meta": {
+    "pdf": "work\\uploads\\elos.pdf",
+    "teacher_request": "Create 5 MCQs from Unit 4 (Passive Voice): Grammar 60%, Reading 40%. Difficulty: 40% easy, 40% medium, 20% hard. Bloom’s: Understand, Apply, Analyze.",
+    "q_type": "MCQ",
+    "items_path": "work\\runs\\cd9d4a31bd9848d68a71c787420bbb38-items.json",
+    "docx_path": "work\\outputs\\final_quiz.docx",
+    "quiz_path": "/workflow/quiz/cd9d4a31bd9848d68a71c787420bbb38"
+  },
+  "message": "Share quiz: /workflow/quiz/cd9d4a31bd9848d68a71c787420bbb38",
+  "heartbeat_ts": 1756899347.0316658
+}

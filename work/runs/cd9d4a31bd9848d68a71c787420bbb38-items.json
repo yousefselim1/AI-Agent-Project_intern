@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Which of the following sentences is written in the passive voice?",
+    "options": [
+      "The dog chased the ball.",
+      "The report was written by the committee.",
+      "She is reading a book.",
+      "They are building a house."
+    ],
+    "correct_answer": "The report was written by the committee.",
+    "rationale": "The passive voice is formed using a form of 'to be' and the past participle of the verb. In this case, 'was written' indicates the passive voice, and the subject 'the report' receives the action.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "options": [
+      "The ball chased the dog.",
+      "The ball was chased by the dog.",
+      "The dog was chased by the ball.",
+      "Chasing the ball was done by the dog."
+    ],
+    "correct_answer": "The ball was chased by the dog.",
+    "rationale": "The passive voice focuses on the receiver of the action (the ball). The correct passive construction uses 'was chased by' to show the action done to the ball by the dog.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Convert the following active voice sentence into passive voice: 'Shakespeare wrote Hamlet.'",
+    "options": [
+      "Hamlet wrote Shakespeare.",
+      "Hamlet was written by Shakespeare.",
+      "Shakespeare was written by Hamlet.",
+      "Writing Hamlet was done by Shakespeare."
+    ],
+    "correct_answer": "Hamlet was written by Shakespeare.",
+    "rationale": "In the passive voice, the object of the active sentence (Hamlet) becomes the subject, and the verb 'wrote' changes to 'was written,' followed by 'by Shakespeare' to indicate the original actor.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to Strunk, what is generally true of passive voice?",
+    "options": [
+      "It is always the best choice for clarity.",
+      "It should be used frequently to add complexity.",
+      "It should generally be avoided in favor of active voice.",
+      "It is preferred when the actor is unknown."
+    ],
+    "correct_answer": "It should generally be avoided in favor of active voice.",
+    "rationale": "Strunk advocates for the active voice, stating that it is more direct and forceful than the passive voice. While there are exceptions, active voice is generally preferred.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "In which of the following scenarios is the passive voice most appropriate, according to Strunk's *Elements of Style*?",
+    "options": [
+      "When the writer wants to be more direct and vigorous.",
+      "When the actor is unknown or unimportant.",
+      "When the writer wants to avoid making definite assertions.",
+      "When the writer wants to use more words to fill space."
+    ],
+    "correct_answer": "When the actor is unknown or unimportant.",
+    "rationale": "Strunk suggests using the passive voice when the subject performing the action is less important than the action itself, or when the subject is unknown. This is in contrast to the active voice, which is generally more direct and vigorous.",
+    "estimated_difficulty": "hard"
+  }
+]

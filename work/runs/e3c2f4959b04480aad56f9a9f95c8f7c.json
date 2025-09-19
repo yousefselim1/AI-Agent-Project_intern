@@ -1,0 +1,15 @@
+{
+  "run_id": "e3c2f4959b04480aad56f9a9f95c8f7c",
+  "status": "failed",
+  "step": "evaluate",
+  "error": "RuntimeError: Max retries exceeded due to errors",
+  "artifact_path": null,
+  "meta": {
+    "pdf": "work\\uploads\\Noor-Book.com_2021_3_.pdf",
+    "teacher_request": "انشئ خمسه اسئله عن كتاب الايام للكاتب طه حسين",
+    "q_type": "MCQ",
+    "student_title": "Arabic Quiz"
+  },
+  "message": "Evaluating items (pass 1/2)…",
+  "heartbeat_ts": 1756915617.2716143
+}

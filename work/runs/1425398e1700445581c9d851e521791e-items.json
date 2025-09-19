@@ -1,0 +1,131 @@
+[
+  {
+    "question": "Which of the following sentences is written in the passive voice?",
+    "question_text": "Which of the following sentences is written in the passive voice?",
+    "options": [
+      "The dog chased the ball.",
+      "The report was written by the committee.",
+      "She sings beautifully.",
+      "They are building a new house."
+    ],
+    "correct_answer": "The report was written by the committee.",
+    "rationale": "The passive voice is formed using a form of 'to be' plus the past participle of the verb. In this case, 'was written' indicates the passive voice, and the subject 'the report' is acted upon.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following sentences uses the passive voice?",
+    "question_text": "Which of the following sentences uses the passive voice?",
+    "options": [
+      "The chef prepared the meal.",
+      "The car was driven by John.",
+      "The sun rises in the east.",
+      "Birds fly south for the winter.",
+      "She is reading a book."
+    ],
+    "correct_answer": "The car was driven by John.",
+    "rationale": "The passive voice is used when the subject receives the action, rather than performs it. 'Was driven' indicates the passive voice, with 'the car' being the recipient of the action.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences is written in the passive voice?",
+    "question_text": "Which of the following sentences is written in the passive voice?",
+    "options": [
+      "The dog chased the ball.",
+      "The report was written by the committee.",
+      "She sings beautifully.",
+      "They are building a new house."
+    ],
+    "correct_answer": "The report was written by the committee.",
+    "rationale": "Passive voice constructions typically involve a form of 'to be' and a past participle, with the subject receiving the action rather than performing it. In this case, 'was written' indicates the passive voice.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "question_text": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "options": [
+      "The ball chased the dog.",
+      "The ball was chased by the dog.",
+      "Chasing the ball was done by the dog.",
+      "The dog was chased by the ball."
+    ],
+    "correct_answer": "The ball was chased by the dog.",
+    "rationale": "In the passive voice, the object of the active sentence becomes the subject, and the verb is changed to a form of 'to be' + past participle, followed by 'by' + the original subject. 'The ball was chased by the dog' correctly applies this transformation.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "question_text": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "options": [
+      "The ball chased the dog.",
+      "The ball was chased by the dog.",
+      "The dog was chased by the ball.",
+      "Chasing the ball was the dog.",
+      "The ball is chasing the dog."
+    ],
+    "correct_answer": "The ball was chased by the dog.",
+    "rationale": "In passive voice, the object of the active sentence becomes the subject, and the subject becomes the object of the preposition 'by'. The verb 'chased' needs to be converted to 'was chased' to reflect the passive construction.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "question_text": "Which of the following sentences correctly converts the active voice sentence 'The dog chased the ball' into passive voice?",
+    "options": [
+      "The ball chased the dog.",
+      "The ball was chased by the dog.",
+      "The dog was chased by the ball.",
+      "Chasing the ball was the dog's activity."
+    ],
+    "correct_answer": "The ball was chased by the dog.",
+    "rationale": "The passive voice emphasizes the object of the action (the ball) and uses a form of 'to be' plus the past participle of the verb. The correct passive voice construction maintains the original meaning while shifting the focus.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which sentence demonstrates the most effective use of passive voice, considering the context provided in the text?",
+    "options": [
+      "My first visit to Boston will always be remembered by me.",
+      "The dramatists of the Restoration are little esteemed today.",
+      "Gold was not allowed to be exported.",
+      "A survey of this region was made in 1900."
+    ],
+    "correct_answer": "The dramatists of the Restoration are little esteemed today.",
+    "rationale": "The text suggests passive voice is appropriate when the subject receiving the action is more important than the actor. In this case, the focus is on the dramatists, not on who esteems them.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which of the following sentences from the text is written in the passive voice?",
+    "question_text": "Which of the following sentences from the text is written in the passive voice?",
+    "options": [
+      "He picked up the heavy lamp from the table and began to explore.",
+      "Modern readers have little esteem for the dramatists of the Restoration.",
+      "The dramatists of the Restoration are little esteemed to-day.",
+      "Dead leaves covered the ground."
+    ],
+    "correct_answer": "The dramatists of the Restoration are little esteemed to-day.",
+    "rationale": "The passive voice is formed using a form of the verb 'to be' plus the past participle of the main verb. In the correct answer, 'are esteemed' fits this pattern, indicating that the subject (dramatists) receives the action rather than performs it.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Based on the context of the passage, which of the following is the most likely implied agent in the sentence, \"Gold was not allowed to be exported?\"",
+    "rationale": "The sentence \"Gold was not allowed to be exported\" implies that some authority or governing body prohibited the export. The most logical choice, given the context, would be the government.",
+    "estimated_difficulty": "medium",
+    "options": [
+      "The miners.",
+      "The merchants.",
+      "The government.",
+      "The public."
+    ],
+    "correct_answer": "The government."
+  },
+  {
+    "question": "In the sentence, \"The dramatists of the Restoration are little esteemed to-day,\" why is the passive voice used?",
+    "rationale": "The passive voice is used here to emphasize the dramatists of the Restoration, making them the subject of the sentence. This is appropriate because the surrounding paragraph discusses the dramatists of the Restoration, making them the central focus.",
+    "estimated_difficulty": "hard",
+    "options": [
+      "To avoid identifying who holds the esteem.",
+      "To emphasize the dramatists of the Restoration.",
+      "To make the sentence more concise.",
+      "To make the sentence more direct and vigorous."
+    ],
+    "correct_answer": "To emphasize the dramatists of the Restoration."
+  }
+]

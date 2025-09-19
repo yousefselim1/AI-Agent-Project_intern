@@ -1,0 +1,15 @@
+{
+  "run_id": "ce4fc56f83e1498ba14e4a81e9c97ca6",
+  "status": "failed",
+  "step": "generate",
+  "error": "IndexError: tuple index out of range",
+  "artifact_path": null,
+  "meta": {
+    "pdf": "work\\uploads\\Social_prp1_Tr1.pdf",
+    "teacher_request": "create 5 questions from the pdf provided",
+    "q_type": "MCQ",
+    "student_title": "Arabic Quiz"
+  },
+  "message": "Generating items (pass 1/2) (MCQ)…",
+  "heartbeat_ts": 1756913707.134795
+}

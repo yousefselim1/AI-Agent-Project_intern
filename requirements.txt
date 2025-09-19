@@ -1,0 +1,16 @@
+PyMuPDF==1.24.9
+pdfminer.six==20240706
+python-docx
+sentence-transformers
+faiss-cpu
+chromadb
+langchain
+langgraph
+llama-index
+torch
+transformers
+reportlab
+requests
+flask
+flask-cors
+werkzeug

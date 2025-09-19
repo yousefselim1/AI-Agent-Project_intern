@@ -1,0 +1,15 @@
+{
+  "run_id": "122b651121774a9e9af2d2fe77010fbe",
+  "status": "failed",
+  "step": "plan",
+  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyBfRVkFPPoFb0GXn1_kNpcf-KN0YFsMAnk",
+  "artifact_path": null,
+  "meta": {
+    "pdf": "work\\uploads\\Social_prp1_Tr1.pdf",
+    "teacher_request": "اعملي 10 اسئله من هذا الكتاب",
+    "q_type": "MCQ",
+    "student_title": "Arabic Quiz"
+  },
+  "message": "Planning objectives…",
+  "heartbeat_ts": 1756900440.8401084
+}

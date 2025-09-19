@@ -1,0 +1,10 @@
+{
+  "run_id": "768eaa7c2f3646c6ba04b61173911ed4",
+  "status": "failed",
+  "step": "ingest",
+  "error": "NotImplementedError: Replace with src.ingest.ingest_pdf",
+  "artifact_path": null,
+  "meta": {
+    "pdf": "work\\uploads\\elos.pdf"
+  }
+}

@@ -1,0 +1,1022 @@
+[
+  {
+    "question": "According to Strunk's *Elements of Style*, what is the primary function of a topic sentence in a paragraph?",
+    "options": [
+      "To introduce a completely new and unrelated idea.",
+      "To confuse the reader and challenge their understanding.",
+      "To indicate the purpose of the paragraph to the reader.",
+      "To provide a summary of the entire essay."
+    ],
+    "correct_answer": "To indicate the purpose of the paragraph to the reader.",
+    "rationale": "Strunk emphasizes that a topic sentence helps the reader understand the paragraph's main idea from the outset, aiding comprehension and retention. The text explicitly states that the practice enables the reader to discover the purpose of each paragraph as he begins to read it.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following best describes Strunk's recommended structure for a paragraph in expository or argumentative writing?",
+    "options": [
+      "Begin with a digression, develop the idea randomly, and end with a summary.",
+      "Start with a topic sentence, explain or develop it in subsequent sentences, and conclude by emphasizing the thought or stating a consequence.",
+      "Present evidence first, then introduce the topic sentence, and end with a question.",
+      "Begin with a personal anecdote, provide historical context, and end with a call to action."
+    ],
+    "correct_answer": "Start with a topic sentence, explain or develop it in subsequent sentences, and conclude by emphasizing the thought or stating a consequence.",
+    "rationale": "Strunk explicitly recommends a structure where the topic sentence comes first, followed by supporting sentences, and concluding with an emphasis or consequence to reinforce the main idea. This structure aims for clarity and reader comprehension.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to Strunk's *Elements of Style*, which of the following best describes the purpose of a topic sentence in a paragraph?",
+    "options": [
+      "To introduce a completely new idea unrelated to the rest of the paragraph.",
+      "To summarize the entire essay in a single sentence.",
+      "To indicate the main idea of the paragraph at or near the beginning.",
+      "To provide a concluding remark that contradicts the paragraph's content."
+    ],
+    "correct_answer": "To indicate the main idea of the paragraph at or near the beginning.",
+    "rationale": "Strunk emphasizes that a topic sentence should appear early in the paragraph to help the reader understand the paragraph's purpose from the outset.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to Strunk, what is the primary goal in applying the rules of writing?",
+    "options": [
+      "To demonstrate superior knowledge of grammar.",
+      "To aid the reader in understanding the writer's message.",
+      "To strictly adhere to all conventions, regardless of context.",
+      "To impress other writers with complex sentence structures."
+    ],
+    "correct_answer": "To aid the reader in understanding the writer's message.",
+    "rationale": "Strunk emphasizes clarity and aiding the reader as the central purpose behind following the rules of writing, not simply adhering to convention for its own sake.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Strunk suggests that accomplished writers sometimes disregard rules of rhetoric. What condition does he place on this practice?",
+    "options": [
+      "They should only do so when writing fiction.",
+      "They must compensate for the violation with some other merit in the sentence.",
+      "They should always explain their reasons for doing so in a footnote.",
+      "They must first obtain permission from a writing instructor."
+    ],
+    "correct_answer": "They must compensate for the violation with some other merit in the sentence.",
+    "rationale": "Strunk acknowledges that experienced writers may break rules, but only if the resulting sentence achieves some compensating benefit, suggesting a deliberate and skillful choice rather than a careless error.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "According to Strunk's *Elements of Style*, what is the primary function of a topic sentence in a paragraph?",
+    "options": [
+      "To introduce a new and unrelated idea.",
+      "To summarize the entire essay.",
+      "To indicate the main idea of the paragraph.",
+      "To provide a transition to the next paragraph."
+    ],
+    "correct_answer": "To indicate the main idea of the paragraph.",
+    "rationale": "Strunk explicitly states that a paragraph should begin with a topic sentence to help the reader understand the purpose of the paragraph from the outset.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which of the following best describes Strunk's recommendation for the concluding sentence of a paragraph?",
+    "options": [
+      "It should introduce a counter-argument.",
+      "It should digress from the main point.",
+      "It should emphasize the topic sentence or state a consequence.",
+      "It should pose a question for the reader to consider."
+    ],
+    "correct_answer": "It should emphasize the topic sentence or state a consequence.",
+    "rationale": "Strunk advises ending a paragraph in conformity with the beginning, either by emphasizing the thought of the topic sentence or by stating an important consequence.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Strunk emphasizes the importance of plain English. Which of the following paragraph structures would he likely favor?",
+    "options": [
+      "A paragraph that begins with a complex analogy and ends with a simple statement.",
+      "A paragraph that meanders through several related ideas before arriving at a conclusion.",
+      "A paragraph that begins with a topic sentence, develops it with supporting details, and ends with a concluding thought.",
+      "A paragraph that consists of a single, long sentence filled with parenthetical expressions."
+    ],
+    "correct_answer": "A paragraph that begins with a topic sentence, develops it with supporting details, and ends with a concluding thought.",
+    "rationale": "This structure aligns with Strunk's emphasis on clarity and directness, where the topic sentence guides the reader and the concluding sentence reinforces the main idea.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to the provided text, what is the purpose of including single-sentence paragraphs in an exposition or argument?",
+    "options": [
+      "To add stylistic flair and variety.",
+      "To provide a concise summary of the main points.",
+      "To indicate the relation between parts of the exposition or argument.",
+      "To confuse the reader and challenge their understanding."
+    ],
+    "correct_answer": "To indicate the relation between parts of the exposition or argument.",
+    "rationale": "The text states that single sentences may be used as paragraphs for transition, indicating the relationship between different parts of an exposition or argument.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Based on the provided text, which of the following paragraph structures would Strunk likely consider *least* effective?",
+    "options": [
+      "A paragraph that opens with a clear topic sentence and provides supporting evidence.",
+      "A paragraph that begins with a general observation and narrows down to a specific point.",
+      "A paragraph that starts with a specific example and builds towards a broader conclusion.",
+      "A paragraph that ends with a digression, moving away from the main topic."
+    ],
+    "correct_answer": "A paragraph that ends with a digression, moving away from the main topic.",
+    "rationale": "Strunk explicitly warns against ending a paragraph with a digression, as it detracts from the focus and coherence of the paragraph.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which sentence best demonstrates the principle of parallel construction, as outlined by Strunk?",
+    "options": [
+      "She enjoys reading, to hike, and also swimming.",
+      "She enjoys reading, hiking, and to swim.",
+      "She enjoys reading, hiking, and swimming.",
+      "She enjoys to read, hiking, and swimming."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and swimming.",
+    "rationale": "Parallel construction requires that elements in a series have the same grammatical form.  The correct answer uses all gerunds, maintaining consistency.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence best demonstrates the principle of parallel construction as outlined in Strunk's \"Elements of Style\"?",
+    "options": [
+      "She enjoys reading, to hike, and also swimming.",
+      "She enjoys reading, hiking, and swimming.",
+      "She enjoys to read, hiking, and to swim.",
+      "She enjoys reading, she likes hiking, and swimming is fun."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and swimming.",
+    "rationale": "Parallel construction requires similar content to be expressed in similar grammatical form. \"She enjoys reading, hiking, and swimming\" uses gerunds consistently, creating a balanced and clear sentence.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to Strunk, which of the following sentences is most effective in conveying a positive statement?",
+    "options": [
+      "He is not unafraid of heights.",
+      "He is not afraid of heights.",
+      "He is somewhat afraid of heights.",
+      "He is afraid of heights."
+    ],
+    "correct_answer": "He is afraid of heights.",
+    "rationale": "Strunk advocates for positive statements. \"He is afraid of heights\" is the most direct and positive way to convey the information, avoiding double negatives or hedging.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which revision best applies Strunk's advice to omit unnecessary words and avoid weak intensifiers like 'so'?",
+    "options": [
+      "The weather was so incredibly warm yesterday.",
+      "The weather was very warm yesterday.",
+      "The weather was extremely warm yesterday.",
+      "The weather was warm yesterday."
+    ],
+    "correct_answer": "The weather was warm yesterday.",
+    "rationale": "Strunk advises against using intensifiers like 'so' when they don't add significant meaning. \"The weather was warm yesterday\" is the most concise and effective option.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences demonstrates the correct use of commas before coordinating conjunctions joining independent clauses, according to Strunk?",
+    "options": [
+      "The dog barked loudly and it woke up the neighbors.",
+      "The dog barked loudly, and it woke up the neighbors.",
+      "The dog barked loudly and, it woke up the neighbors.",
+      "The dog barked loudly, and, it woke up the neighbors."
+    ],
+    "correct_answer": "The dog barked loudly, and it woke up the neighbors.",
+    "rationale": "Strunk's rule dictates a comma before 'and' (or 'but') when it joins two independent clauses. \"The dog barked loudly\" and \"it woke up the neighbors\" are both independent clauses.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence best demonstrates parallel structure, according to Strunk's principles?",
+    "options": [
+      "She enjoys reading, to hike, and knitting.",
+      "She enjoys reading, hiking, and she also likes to knit.",
+      "She enjoys reading, hiking, and knitting.",
+      "She enjoys to read, hiking, and she likes knitting."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and knitting.",
+    "rationale": "Parallel structure requires similar grammatical forms for similar content. Only 'reading, hiking, and knitting' maintains this consistency.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Evaluate which sentence most effectively uses the active voice, according to Strunk's recommendation?",
+    "options": [
+      "The ball was caught by the boy.",
+      "The report is being written by the committee.",
+      "The boy caught the ball.",
+      "Mistakes were made."
+    ],
+    "correct_answer": "The boy caught the ball.",
+    "rationale": "The active voice is generally more direct and concise. 'The boy caught the ball' clearly identifies the actor and the action.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences best exemplifies Strunk's principle of putting statements in positive form?",
+    "options": [
+      "He was not very happy about the news.",
+      "She did not lack intelligence.",
+      "He was unhappy about the news.",
+      "She was intelligent."
+    ],
+    "correct_answer": "She was intelligent.",
+    "rationale": "Positive statements are clearer and more direct than negative ones. 'She was intelligent' is a direct, positive assertion.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Assess which revision most effectively applies Strunk's advice on avoiding unnecessary words (like 'system')?",
+    "options": [
+      "The university has implemented a new system of registration.",
+      "The university has implemented a new registration system.",
+      "The university has a registration system that is new.",
+      "The university has implemented a new registration."
+    ],
+    "correct_answer": "The university has implemented a new registration.",
+    "rationale": "Strunk advises against unnecessary words. Removing 'system' makes the sentence more concise without losing meaning.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Evaluate which sentence correctly uses commas according to Strunk's rule regarding independent clauses joined by a conjunction?",
+    "options": [
+      "The sun was shining brightly and the birds were singing.",
+      "The sun was shining brightly, and the birds were singing.",
+      "The sun was shining brightly and, the birds were singing.",
+      "The sun was shining brightly, and, the birds were singing."
+    ],
+    "correct_answer": "The sun was shining brightly, and the birds were singing.",
+    "rationale": "Strunk advises placing a comma before 'and' or 'but' when they introduce an independent clause. The second option correctly applies this rule.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which sentence best demonstrates sophisticated vocabulary and sentence structure to persuade an audience that historical study is valuable?",
+    "options": [
+      "History is cool because it tells us about old stuff.",
+      "Studying history helps us not make the same mistakes again.",
+      "A comprehensive understanding of historical antecedents is indispensable for discerning contemporary societal trends and formulating judicious policies.",
+      "History is okay, I guess, and some people like it."
+    ],
+    "correct_answer": "A comprehensive understanding of historical antecedents is indispensable for discerning contemporary societal trends and formulating judicious policies.",
+    "rationale": "This option uses advanced vocabulary (antecedents, indispensable, discerning, judicious) and a complex sentence structure to create a persuasive argument for the value of historical study.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which revision of the following sentence most effectively employs sophisticated vocabulary and sentence structure to advocate for environmental conservation: 'We should save the trees.'?",
+    "options": [
+      "Trees are important, so let's keep them around.",
+      "Saving trees is a good idea.",
+      "The imperative to safeguard arboreal ecosystems stems from their pivotal role in atmospheric regulation, biodiversity preservation, and the mitigation of climate change.",
+      "We need trees, okay?"
+    ],
+    "correct_answer": "The imperative to safeguard arboreal ecosystems stems from their pivotal role in atmospheric regulation, biodiversity preservation, and the mitigation of climate change.",
+    "rationale": "This option uses sophisticated vocabulary (imperative, safeguard, arboreal, ecosystems, pivotal, atmospheric regulation, biodiversity preservation, mitigation) and a complex sentence structure to create a persuasive argument for environmental conservation.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Imagine you are writing an essay arguing for increased funding for the arts. Which sentence best exemplifies the use of sophisticated language and sentence structure to persuade the reader?",
+    "options": [
+      "Art is neat and fun, so give it money.",
+      "The arts are important for kids.",
+      "Investing in the arts fosters creativity and makes society better.",
+      "A robust infusion of capital into artistic endeavors is paramount to cultivating societal innovation, enriching cultural patrimony, and fostering empathetic understanding across diverse demographics."
+    ],
+    "correct_answer": "A robust infusion of capital into artistic endeavors is paramount to cultivating societal innovation, enriching cultural patrimony, and fostering empathetic understanding across diverse demographics.",
+    "rationale": "This option employs advanced vocabulary (robust, infusion, capital, artistic endeavors, paramount, cultivating, societal innovation, enriching, cultural patrimony, empathetic understanding, diverse demographics) and a complex sentence structure to create a persuasive argument for increased arts funding.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which sentence demonstrates the correct use of the subjunctive mood?",
+    "options": [
+      "If I was you, I would take the job.",
+      "If I were you, I would take the job.",
+      "If I am you, I will take the job.",
+      "If I would be you, I will take the job."
+    ],
+    "correct_answer": "If I were you, I would take the job.",
+    "rationale": "The subjunctive mood is used to express hypothetical or contrary-to-fact situations. 'Were' is the correct subjunctive form of 'to be' in this context.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences is a complex sentence?",
+    "options": [
+      "The dog barked loudly.",
+      "The cat sat on the mat.",
+      "Because it was raining, we stayed inside.",
+      "She went to the store and bought milk."
+    ],
+    "correct_answer": "Because it was raining, we stayed inside.",
+    "rationale": "A complex sentence contains one independent clause and at least one dependent clause. 'Because it was raining' is a dependent clause, and 'we stayed inside' is an independent clause.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which sentence demonstrates the correct use of the subjunctive mood?",
+    "options": [
+      "If I was you, I would take the job.",
+      "If I were you, I would take the job.",
+      "If I would have been you, I would have taken the job.",
+      "If I am you, I will take the job."
+    ],
+    "correct_answer": "If I were you, I would take the job.",
+    "rationale": "The subjunctive mood is used to express hypothetical or contrary-to-fact situations. 'If I were you' correctly uses the subjunctive 'were' instead of 'was' in this context.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences is a complex sentence?",
+    "options": [
+      "The dog barked loudly.",
+      "The cat purred and the bird sang.",
+      "Because it was raining, we stayed inside.",
+      "She likes to read books."
+    ],
+    "correct_answer": "Because it was raining, we stayed inside.",
+    "rationale": "A complex sentence contains one independent clause and at least one dependent clause. 'Because it was raining' is a dependent clause, and 'we stayed inside' is an independent clause.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Identify the sentence that uses parallel structure correctly.",
+    "options": [
+      "She enjoys reading, to hike, and cooking.",
+      "She enjoys reading, hiking, and to cook.",
+      "She enjoys to read, hiking, and cooking.",
+      "She enjoys reading, hiking, and cooking."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and cooking.",
+    "rationale": "Parallel structure requires that elements in a list or series have the same grammatical form. In this case, all three elements are gerunds (reading, hiking, and cooking).",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence correctly uses the subjunctive mood to express a wish?",
+    "options": [
+      "I wish I was taller.",
+      "I wish I were taller.",
+      "I wish I am taller.",
+      "I wish I would be taller."
+    ],
+    "correct_answer": "I wish I were taller.",
+    "rationale": "The subjunctive mood is used to express wishes, hypothetical situations, or conditions contrary to fact. 'Were' is the correct subjunctive form of 'to be' in this context.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Identify the sentence that demonstrates the correct use of parallel structure.",
+    "options": [
+      "She enjoys reading, to hike, and cooking.",
+      "She enjoys reading, hiking, and to cook.",
+      "She enjoys to read, hiking, and cooking.",
+      "She enjoys reading, hiking, and cooking."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and cooking.",
+    "rationale": "Parallel structure requires that elements in a list or series have the same grammatical form. In this case, all elements are gerunds.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which sentence uses a complex sentence structure most effectively to show cause and effect?",
+    "options": [
+      "The dog barked, and the cat ran away.",
+      "Because the dog barked loudly, the cat ran away in fear.",
+      "The dog barked; the cat ran away.",
+      "The dog barked, but the cat ran away."
+    ],
+    "correct_answer": "Because the dog barked loudly, the cat ran away in fear.",
+    "rationale": "This sentence uses a subordinating conjunction ('because') to clearly establish the cause-and-effect relationship between the dog's barking and the cat's reaction, forming a complex sentence.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Choose the sentence that correctly uses the subjunctive mood to express a hypothetical situation.",
+    "options": [
+      "If I was you, I would study harder.",
+      "If I were you, I would study harder.",
+      "If I am you, I would study harder.",
+      "If I will be you, I would study harder."
+    ],
+    "correct_answer": "If I were you, I would study harder.",
+    "rationale": "The subjunctive 'were' is used to express a hypothetical or contrary-to-fact condition. 'Was' is incorrect in this context.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences demonstrates the most effective use of a complex sentence to convey a nuanced relationship between ideas?",
+    "options": [
+      "He went to the store, and he bought milk.",
+      "Although he was tired, he went to the store to buy milk, because his family needed it for breakfast.",
+      "He was tired, so he went to the store.",
+      "He went to the store; he bought milk."
+    ],
+    "correct_answer": "Although he was tired, he went to the store to buy milk, because his family needed it for breakfast.",
+    "rationale": "This sentence uses both 'although' and 'because' to show the contrast between his tiredness and his action, and the reason for his action, creating a complex and nuanced understanding of the situation.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "In the context of paragraph construction, what does it mean to 'vegetate like the country'?",
+    "options": [
+      "To actively engage in rural activities.",
+      "To adopt a passive and restful state, similar to the natural environment.",
+      "To cultivate a garden with various vegetables.",
+      "To study the local flora and fauna extensively."
+    ],
+    "correct_answer": "To adopt a passive and restful state, similar to the natural environment.",
+    "rationale": "The phrase 'vegetate like the country' suggests a state of inactivity and peaceful existence, mirroring the tranquility of the countryside.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "In the context of historical writing, what does it mean to study the 'physiology of nations'?",
+    "options": [
+      "To analyze the geographical boundaries of different countries.",
+      "To investigate the biological characteristics of the people in a nation.",
+      "To examine the underlying structures and processes that determine a nation's well-being and development.",
+      "To focus on the physical health and medical practices of a nation's population."
+    ],
+    "correct_answer": "To examine the underlying structures and processes that determine a nation's well-being and development.",
+    "rationale": "The 'physiology of nations' refers to studying the internal workings and vital processes that contribute to a nation's overall health, growth, and stability, similar to how physiology studies the functions of a living organism.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "What is the meaning of 'co-ordinate ideas' in the context of sentence construction?",
+    "options": [
+      "Ideas that are dependent on each other.",
+      "Ideas that are of equal importance and grammatical rank.",
+      "Ideas that contradict each other.",
+      "Ideas that are presented in a chronological order."
+    ],
+    "correct_answer": "Ideas that are of equal importance and grammatical rank.",
+    "rationale": "Co-ordinate ideas are those that hold the same level of significance and grammatical structure within a sentence, often connected by coordinating conjunctions.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "In the context of paragraph construction, what does 'subdivision' refer to?",
+    "options": [
+      "Dividing a word at the end of a line",
+      "Breaking a paragraph into multiple paragraphs based on topics",
+      "Using shorter sentences within a paragraph",
+      "Adding more descriptive details to a paragraph"
+    ],
+    "correct_answer": "Breaking a paragraph into multiple paragraphs based on topics",
+    "rationale": "Based on the text, subdivision refers to dividing a subject into topics, each of which becomes a paragraph.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what is the primary purpose of using paragraphs to separate topics?",
+    "options": [
+      "To make the writing appear longer",
+      "To confuse the reader",
+      "To aid the reader in understanding the structure and development of the subject",
+      "To fulfill a length requirement"
+    ],
+    "correct_answer": "To aid the reader in understanding the structure and development of the subject",
+    "rationale": "The text explicitly states that the object of treating each topic in a paragraph by itself is to aid the reader.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "In the context of dividing words at the end of a line, what does 'formation' refer to?",
+    "options": [
+      "The visual appearance of the word",
+      "The etymology or structural components of the word",
+      "The length of the word",
+      "The word's definition"
+    ],
+    "correct_answer": "The etymology or structural components of the word",
+    "rationale": "The text provides examples like 'know-ledge' and 'Shake-speare' to illustrate dividing words based on their formation, which relates to their structural components.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "In the context of paragraph division, what does 'subdivision' refer to?",
+    "options": [
+      "Dividing words at the end of a line.",
+      "Breaking a subject into smaller, more specific topics.",
+      "Using shorter sentences within a paragraph.",
+      "Adding more examples to support a single idea."
+    ],
+    "correct_answer": "Breaking a subject into smaller, more specific topics.",
+    "rationale": "The text discusses subdividing a subject into topics, each forming a paragraph, to aid the reader's understanding. Therefore, subdivision refers to breaking down a subject into smaller, more manageable topics.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what is the primary purpose of using paragraphs to organize a composition?",
+    "options": [
+      "To make the writing appear longer.",
+      "To signal to the reader that a new aspect of the subject is being discussed.",
+      "To provide visual breaks in the text.",
+      "To allow the writer to change their mind more easily."
+    ],
+    "correct_answer": "To signal to the reader that a new aspect of the subject is being discussed.",
+    "rationale": "The text explicitly states that the beginning of each paragraph signals to the reader that a new step in the development of the subject has been reached, making it easier to follow the line of reasoning.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "What does the phrase 'co-ordinate ideas' mean in the context of composition?",
+    "options": [
+      "Ideas that are of equal importance and grammatical rank.",
+      "Ideas that are presented in a confusing or disorganized manner.",
+      "Ideas that are completely different from each other.",
+      "Ideas that are presented in a chronological order."
+    ],
+    "correct_answer": "Ideas that are of equal importance and grammatical rank.",
+    "rationale": "While the text doesn't explicitly define 'co-ordinate ideas,' the surrounding context of sentence structure and parallel form implies that it refers to ideas of equal grammatical weight and importance that should be expressed in a similar manner.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "In the context of word division at the end of a line, what does 'formation' refer to?",
+    "options": [
+      "The visual appearance of the word.",
+      "The etymological roots and structure of the word.",
+      "The length of the word.",
+      "The frequency with which the word is used."
+    ],
+    "correct_answer": "The etymological roots and structure of the word.",
+    "rationale": "The text provides examples like 'know-ledge' and 'de-scribe,' indicating that 'formation' in this context refers to dividing words based on their constituent parts and etymological structure, not just arbitrary visual breaks.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Based on the preface, who is the intended audience for this book?",
+    "options": [
+      "Professional writers seeking advanced techniques.",
+      "Students in English courses combining composition and literature.",
+      "Linguists studying the evolution of English grammar.",
+      "General readers interested in improving their vocabulary."
+    ],
+    "correct_answer": "Students in English courses combining composition and literature.",
+    "rationale": "The preface explicitly states that the book is intended for use in English courses where composition is combined with the study of literature.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Based on the preface, what is the primary audience for this book?",
+    "options": [
+      "Professional writers seeking advanced techniques",
+      "Students in English courses combining composition and literature",
+      "Scholars researching the history of English style",
+      "General readers interested in improving their grammar"
+    ],
+    "correct_answer": "Students in English courses combining composition and literature",
+    "rationale": "The preface explicitly states that the book is intended for use in English courses where composition is combined with the study of literature.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "What is the author's main purpose in including examples of paragraph structure and analysis (like the Lecky excerpt)?",
+    "options": [
+      "To demonstrate the author's own superior writing skills.",
+      "To provide models for students to imitate in their own writing.",
+      "To illustrate the principles of effective paragraph construction.",
+      "To critique the writing styles of famous authors."
+    ],
+    "correct_answer": "To illustrate the principles of effective paragraph construction.",
+    "rationale": "The examples are provided to show how topic sentences, supporting details, and concluding sentences work together to create a well-structured paragraph, directly supporting the chapter's focus.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Considering the advice on paragraphing, what can be inferred about the author's view of the reader?",
+    "options": [
+      "The reader is assumed to be highly knowledgeable and requires minimal guidance.",
+      "The reader is assumed to be easily distracted and needs clear signposts.",
+      "The reader is assumed to be resistant to following rules and needs persuasive arguments.",
+      "The reader is assumed to be primarily interested in creative expression rather than technical correctness."
+    ],
+    "correct_answer": "The reader is assumed to be easily distracted and needs clear signposts.",
+    "rationale": "The emphasis on topic sentences and clear paragraph structure suggests the author believes the reader benefits from explicit guidance and organization to follow the argument or narrative effectively.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "What is the primary audience for this text?",
+    "options": [
+      "Professional writers seeking advanced techniques",
+      "Students in English courses learning composition",
+      "Literary critics analyzing complex texts",
+      "General readers interested in improving their writing"
+    ],
+    "correct_answer": "Students in English courses learning composition",
+    "rationale": "The preface states the book is intended for use in English courses where composition is combined with the study of literature, suggesting students are the primary audience.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "What is the author's main purpose in including the section on paragraph construction?",
+    "options": [
+      "To demonstrate the complexity of writing",
+      "To provide a rigid formula for paragraphing",
+      "To aid the reader in understanding and retaining information",
+      "To showcase different writing styles"
+    ],
+    "correct_answer": "To aid the reader in understanding and retaining information",
+    "rationale": "The text explicitly states that the object of treating each topic in a paragraph is to aid the reader by signaling a new step in the development of the subject.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "The inclusion of examples of paragraph structure (e.g., topic sentence at the beginning) suggests the author is trying to:",
+    "options": [
+      "Impress the reader with their knowledge",
+      "Provide practical and easily understandable guidance",
+      "Limit the reader's creativity",
+      "Promote a specific writing style"
+    ],
+    "correct_answer": "Provide practical and easily understandable guidance",
+    "rationale": "By providing examples, the author aims to make the principles of composition more accessible and easier to apply for the reader.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "What can be inferred about the author's view on the importance of structure in writing?",
+    "options": [
+      "Structure is unimportant as long as the content is good.",
+      "Structure is essential for clear communication.",
+      "Structure is only important for academic writing.",
+      "Structure is a matter of personal preference."
+    ],
+    "correct_answer": "Structure is essential for clear communication.",
+    "rationale": "The emphasis on paragraph construction, topic sentences, and logical organization indicates that the author believes structure is crucial for conveying information effectively.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Why does the author include examples of how to divide words into syllables?",
+    "options": [
+      "To demonstrate the arbitrariness of language.",
+      "To provide a comprehensive guide to etymology.",
+      "To help the reader avoid errors in written communication.",
+      "To encourage the reader to memorize vocabulary."
+    ],
+    "correct_answer": "To help the reader avoid errors in written communication.",
+    "rationale": "Correct syllable division is important for proper hyphenation and formatting, contributing to clear and professional writing.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Based on the text, what is the author's likely attitude towards breaking the rules of composition?",
+    "options": [
+      "Rules should never be broken.",
+      "Rules can be broken only after they are fully understood.",
+      "Rules are meant to be broken to achieve originality.",
+      "Rules are irrelevant in modern writing."
+    ],
+    "correct_answer": "Rules can be broken only after they are fully understood.",
+    "rationale": "The preface states that one must first know the rules to break them, suggesting that understanding the rules is a prerequisite for effectively deviating from them.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which of the following is the LEAST reliable source for an argumentative essay on the effects of social media on political discourse?",
+    "options": [
+      "A peer-reviewed academic journal article analyzing social media's impact on political campaigns.",
+      "A government report on the use of social media in political communication.",
+      "A blog post by a political activist with a clear partisan agenda.",
+      "A study conducted by a non-partisan research organization on online political engagement."
+    ],
+    "correct_answer": "A blog post by a political activist with a clear partisan agenda.",
+    "rationale": "Blog posts by political activists are likely to be biased and lack the rigorous fact-checking and peer review processes of academic journals, government reports, or non-partisan research studies.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "In evaluating the reliability of a source, what does 'currency' refer to?",
+    "options": [
+      "The monetary cost of accessing the source.",
+      "The author's professional credentials and affiliations.",
+      "The timeliness and up-to-dateness of the information.",
+      "The number of times the source has been cited by other authors."
+    ],
+    "correct_answer": "The timeliness and up-to-dateness of the information.",
+    "rationale": "Currency refers to how recent the information is. Outdated information may not be accurate or relevant for argumentative writing, especially in rapidly evolving fields.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following scenarios BEST demonstrates a potential lack of validity in a research study?",
+    "options": [
+      "The study used a large sample size and rigorous statistical analysis.",
+      "The study's findings contradict the conclusions of several other similar studies.",
+      "The study's methodology does not accurately measure the intended variables.",
+      "The study was funded by a government agency with no vested interest in the results."
+    ],
+    "correct_answer": "The study's methodology does not accurately measure the intended variables.",
+    "rationale": "Validity refers to whether a study measures what it claims to measure. If the methodology is flawed and doesn't accurately capture the intended variables, the study's findings are questionable, regardless of sample size or statistical analysis.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "An argumentative essay cites a study with a small sample size and a high margin of error. What is the MOST appropriate way to address this in the essay?",
+    "options": [
+      "Ignore the limitations of the study and present the findings as definitive evidence.",
+      "Acknowledge the limitations of the study and explain how they might affect the conclusions drawn.",
+      "Dismiss the study entirely as unreliable and avoid using it as evidence.",
+      "Claim that the small sample size is a strength because it allows for more in-depth analysis."
+    ],
+    "correct_answer": "Acknowledge the limitations of the study and explain how they might affect the conclusions drawn.",
+    "rationale": "Acknowledging limitations demonstrates critical thinking and transparency. It's important to use sources responsibly, even if they have weaknesses, by explaining how those weaknesses might influence the interpretation of the evidence.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is the MOST reliable source for information about the correct usage of the English language?",
+    "options": [
+      "A personal blog about grammar",
+      "A tweet from a celebrity known for their writing",
+      "The United States Government Printing Office style guide",
+      "A comment section on a news article"
+    ],
+    "correct_answer": "The United States Government Printing Office style guide",
+    "rationale": "Government printing office style guides are typically considered highly reliable sources for language usage due to their rigorous standards and professional oversight. The other options are less formal and subject to personal opinion or error.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "When evaluating a historical source, which factor is MOST important to consider regarding its reliability?",
+    "options": [
+      "The length of the document",
+      "The author's personal biases and motivations",
+      "The number of citations it has",
+      "The font used in the original printing"
+    ],
+    "correct_answer": "The author's personal biases and motivations",
+    "rationale": "An author's biases and motivations can significantly influence the information presented and its interpretation. Understanding these influences is crucial for assessing the source's reliability and potential for skewed perspectives.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which of the following phrases used in an argument signals a potential lack of validity or reliability in the source?",
+    "options": [
+      "According to a peer-reviewed study...",
+      "Based on anecdotal evidence...",
+      "As reported by multiple news outlets...",
+      "Cited in several academic journals..."
+    ],
+    "correct_answer": "Based on anecdotal evidence...",
+    "rationale": "Anecdotal evidence is based on personal stories and experiences, which are not scientifically rigorous and can be unreliable. Peer-reviewed studies, multiple news outlets, and citations in academic journals are generally indicators of more reliable sources.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "A website claims that a certain diet is 'scientifically proven' to cause rapid weight loss. What should you look for to evaluate the validity of this claim?",
+    "options": [
+      "Testimonials from people who have tried the diet",
+      "The website's design and visual appeal",
+      "Citations to peer-reviewed studies published in reputable scientific journals",
+      "The number of social media followers the website has"
+    ],
+    "correct_answer": "Citations to peer-reviewed studies published in reputable scientific journals",
+    "rationale": "Scientific claims require support from rigorous scientific research. Peer-reviewed studies in reputable journals are the gold standard for validating such claims. Testimonials, website design, and social media followers are not indicators of scientific validity.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "An argumentative essay relies heavily on a single source that presents a controversial viewpoint. What should the writer do to ensure the validity and reliability of their argument?",
+    "options": [
+      "Avoid acknowledging that the viewpoint is controversial.",
+      "Present the source's viewpoint as the only possible interpretation.",
+      "Corroborate the source's claims with evidence from other independent and credible sources.",
+      "Ignore any counterarguments to the source's viewpoint."
+    ],
+    "correct_answer": "Corroborate the source's claims with evidence from other independent and credible sources.",
+    "rationale": "Relying on a single, controversial source can weaken an argument. Corroborating the source's claims with other credible sources strengthens the argument and demonstrates a balanced understanding of the issue.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which of the following is the LEAST important factor when evaluating the reliability of a source?",
+    "options": [
+      "The author's credentials and expertise",
+      "The publication date of the source",
+      "The presence of a bibliography or references",
+      "The color of the source's cover"
+    ],
+    "correct_answer": "The color of the source's cover",
+    "rationale": "The color of a source's cover is irrelevant to its reliability. Author credentials, publication date, and the presence of references are all important factors in determining a source's credibility and trustworthiness.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is the MOST effective way to divide the word 'illustration' at the end of a line?",
+    "options": [
+      "illu-stration",
+      "illus-tration",
+      "illustra-tion",
+      "illustrat-ion"
+    ],
+    "correct_answer": "illus-tration",
+    "rationale": "According to the text, the division of words should follow their formation and pronunciation. 'Illus-tration' best reflects the natural syllable break.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to the text, which of the following is the MOST important consideration when deciding where to divide a word at the end of a line?",
+    "options": [
+      "Avoiding a single letter at the beginning or end of the next line.",
+      "Dividing between double letters.",
+      "Dividing according to the word's formation.",
+      "Dividing based on vowel sounds."
+    ],
+    "correct_answer": "Dividing according to the word's formation.",
+    "rationale": "The text explicitly states that words should be divided according to their formation (e.g., know-ledge), making this the primary principle, although other rules apply as well.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence demonstrates correct parallel structure, adhering to the principle of expressing coordinate ideas in similar form?",
+    "options": [
+      "She enjoys reading novels, to watch movies, and going for walks.",
+      "He is skilled in writing, teaching, and in administration.",
+      "The committee valued his experience, his dedication, and how he solved problems.",
+      "The company focused on increasing efficiency, reducing costs, and improving employee morale."
+    ],
+    "correct_answer": "The company focused on increasing efficiency, reducing costs, and improving employee morale.",
+    "rationale": "Parallel structure requires that elements in a series have the same grammatical form. The correct option uses gerunds (increasing, reducing, improving) consistently.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence demonstrates correct parallel structure?",
+    "options": [
+      "She enjoys reading, to hike, and knitting.",
+      "She enjoys reading, hiking, and to knit.",
+      "She enjoys reading, hiking, and knitting.",
+      "She enjoys to read, hiking, and knitting."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and knitting.",
+    "rationale": "Parallel structure requires that items in a series have the same grammatical form. In this case, all items in the series are gerunds (reading, hiking, knitting).",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Identify the sentence that violates the principle of keeping related words together.",
+    "options": [
+      "He only eats organic vegetables.",
+      "He eats only organic vegetables.",
+      "Only he eats organic vegetables.",
+      "He eats organic vegetables only."
+    ],
+    "correct_answer": "Only he eats organic vegetables.",
+    "rationale": "The placement of 'only' significantly changes the meaning. 'He eats only organic vegetables' correctly modifies 'organic vegetables', indicating he doesn't eat non-organic vegetables. 'Only he eats organic vegetables' implies that no one else eats organic vegetables.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which of the following sentences best adheres to the principle of omitting needless words?",
+    "options": [
+      "Due to the fact that it was raining, the game was cancelled.",
+      "Because of the fact that it was raining, the game was cancelled.",
+      "The reason why the game was cancelled was because it was raining.",
+      "Because it was raining, the game was cancelled."
+    ],
+    "correct_answer": "Because it was raining, the game was cancelled.",
+    "rationale": "This option is the most concise and direct. The other options contain unnecessary phrases like 'due to the fact that' and 'the reason why...was because'.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence demonstrates the most effective placement of the emphatic word?",
+    "options": [
+      "The painting was beautiful, I thought.",
+      "I thought the painting was beautiful.",
+      "Beautiful, I thought the painting was.",
+      "The painting, I thought, was beautiful."
+    ],
+    "correct_answer": "I thought the painting was beautiful.",
+    "rationale": "Placing 'beautiful' at the end of the sentence gives it the most emphasis, as the end of a sentence naturally receives more attention from the reader. While not as strong as other options, it is the best choice.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which sentence demonstrates correct parallel structure?",
+    "options": [
+      "She enjoys reading, to hike, and knitting.",
+      "She enjoys reading, hiking, and to knit.",
+      "She enjoys reading, hiking, and knitting.",
+      "She enjoys to read, hiking, and knitting."
+    ],
+    "correct_answer": "She enjoys reading, hiking, and knitting.",
+    "rationale": "Parallel structure requires that elements in a series have the same grammatical form. In this case, all elements should be gerunds (reading, hiking, knitting).",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Identify the sentence that violates the principle of keeping related words together.",
+    "options": [
+      "He only eats organic vegetables.",
+      "He eats only organic vegetables.",
+      "Only he eats organic vegetables.",
+      "He eats organic vegetables only."
+    ],
+    "correct_answer": "He only eats organic vegetables.",
+    "rationale": "The word 'only' should be placed directly before the word or phrase it modifies. In the incorrect option, 'only' modifies 'eats' instead of 'organic vegetables'.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences correctly uses correlative conjunctions?",
+    "options": [
+      "Not only did he sing, but he also danced.",
+      "He not only sang, but he danced also.",
+      "He not only sang, but also was dancing.",
+      "He sang not only, but he also danced."
+    ],
+    "correct_answer": "Not only did he sing, but he also danced.",
+    "rationale": "Correlative conjunctions (not only/but also, either/or, neither/nor) must be followed by the same grammatical structure. 'Not only did he sing' is correctly paired with 'but he also danced'.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Select the sentence that best avoids needless words.",
+    "options": [
+      "Due to the fact that it was raining, the game was cancelled.",
+      "Because of the fact that it was raining, the game was cancelled.",
+      "The reason the game was cancelled was because it was raining.",
+      "Because it was raining, the game was cancelled."
+    ],
+    "correct_answer": "Because it was raining, the game was cancelled.",
+    "rationale": "The phrase 'Due to the fact that' and similar constructions are wordy and can be replaced with simpler alternatives like 'because'. The most concise option is the best.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "Which sentence demonstrates the most effective placement of the emphatic word?",
+    "options": [
+      "The painting, I thought, was beautiful.",
+      "I thought the painting was beautiful.",
+      "Beautiful, I thought, the painting was.",
+      "Beautiful was the painting, I thought."
+    ],
+    "correct_answer": "I thought the painting was beautiful.",
+    "rationale": "Placing the emphatic word ('beautiful') at the end of the sentence gives it the most impact. While other arrangements are grammatically correct, they lack the same emphasis.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "Which sentence demonstrates the *most* effective use of concise language, avoiding unnecessary words?",
+    "options": [
+      "Acts of a hostile nature were committed by the vandals.",
+      "The vandals committed acts that were of a hostile nature.",
+      "The vandals' acts were hostile in nature.",
+      "The vandals committed hostile acts."
+    ],
+    "correct_answer": "The vandals committed hostile acts.",
+    "rationale": "The most concise option eliminates the redundant phrase \"of a hostile nature\" and uses the adjective \"hostile\" directly to describe the acts.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which sentence corrects the misuse of 'literally'?",
+    "options": [
+      "He was literally dead with fatigue after the marathon.",
+      "She literally flew through the air on the swing.",
+      "The news literally shocked her into silence.",
+      "She was almost dead with fatigue after the marathon."
+    ],
+    "correct_answer": "She was almost dead with fatigue after the marathon.",
+    "rationale": "The word 'literally' should not be used to describe exaggeration or violent metaphor. 'Almost dead with fatigue' is a more accurate and less hyperbolic description.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "According to the text, which of the following phrases is considered overused and should be avoided for freshness?",
+    "options": [
+      "To the same effect",
+      "Along these lines",
+      "Near by",
+      "One of the most"
+    ],
+    "correct_answer": "Along these lines",
+    "rationale": "The text explicitly states that 'along these lines' is overused and writers aiming for freshness should avoid it.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "The text suggests that using 'literally' to describe 'a literal flood of abuse' is:",
+    "options": [
+      "A correct and effective use of the word",
+      "An acceptable exaggeration",
+      "An incorrect use in support of exaggeration",
+      "A strong and vivid metaphor"
+    ],
+    "correct_answer": "An incorrect use in support of exaggeration",
+    "rationale": "The text advises against using 'literally' with exaggeration or violent metaphor, indicating it's an incorrect usage in this context.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following sentences demonstrates the principle of parallel construction, as described in the text?",
+    "options": [
+      "He enjoys swimming, hiking, and to ride a bike.",
+      "She likes to read, to write, and painting.",
+      "They appreciate honesty, integrity, and being loyal.",
+      "He is known for his intelligence, his wit, and his charm."
+    ],
+    "correct_answer": "He is known for his intelligence, his wit, and his charm.",
+    "rationale": "Parallel construction requires similar content and function to be expressed in similar form. In this case, all elements in the series are nouns.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "According to the text, which of these phrases is considered archaic and no longer in good use?",
+    "options": [
+      "Oftentimes",
+      "Near by",
+      "Most all the time",
+      "To the same effect"
+    ],
+    "correct_answer": "Oftentimes",
+    "rationale": "The text explicitly identifies 'oftentimes' and 'ofttimes' as archaic forms, stating that the modern word is 'often'.",
+    "estimated_difficulty": "easy"
+  },
+  {
+    "question": "According to the text, which phrase is considered overused and should be discarded for fresher writing?",
+    "options": [
+      "Along these lines",
+      "To the same effect",
+      "Near by",
+      "One of the most"
+    ],
+    "correct_answer": "Along these lines",
+    "rationale": "The text explicitly states that 'along these lines' is overused and suggests discarding it for originality.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "The text suggests replacing which of the following phrases with a more concise alternative?",
+    "options": [
+      "A literal flood of abuse",
+      "Almost all the time",
+      "Acts of a hostile nature",
+      "One hundred and one"
+    ],
+    "correct_answer": "Acts of a hostile nature",
+    "rationale": "The text suggests replacing 'Acts of a hostile nature' with the more concise 'Hostile acts'.",
+    "estimated_difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is NOT mentioned as an idiom or expression to avoid or use with caution?",
+    "options": [
+      "Lose out",
+      "Try out",
+      "Sign up",
+      "Find out"
+    ],
+    "correct_answer": "Find out",
+    "rationale": "The text mentions 'lose out,' 'try out,' and 'sign up' as expressions to use with caution, but 'find out' is listed as an example of a valid idiomatic combination.",
+    "estimated_difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what is the preferred way to express 'almost everybody'?",
+    "options": [
+      "Most everybody",
+      "Near everybody",
+      "Almost everybody",
+      "Literally everybody"
+    ],
+    "correct_answer": "Almost everybody",
+    "rationale": "The text advises against using 'most' for 'almost,' indicating that 'almost everybody' is the preferred phrasing.",
+    "estimated_difficulty": "easy"
+  }
+]
