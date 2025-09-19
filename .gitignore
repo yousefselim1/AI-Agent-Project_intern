@@ -1,0 +1,7 @@
+echo ^__pycache__^>^.gitignore
+echo *.pyc>>.gitignore
+echo .venv/>>.gitignore
+echo work/runs/>>.gitignore
+echo work/outputs/>>.gitignore
+echo work/uploads/>>.gitignore
+echo *.log>>.gitignore
